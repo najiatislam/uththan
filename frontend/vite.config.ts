@@ -27,7 +27,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg}'],
         runtimeCaching: [
           {
-            urlPattern: /^https:\/\/uththan-api\.onrender\.com\/api\//,
+            urlPattern: /^https:\/\/uththan\.onrender\.com\/api\//,
             handler: 'NetworkFirst',
             options: {
               cacheName: 'api-cache',
