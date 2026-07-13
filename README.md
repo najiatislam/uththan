@@ -13,6 +13,11 @@
 - **Database:** MongoDB Atlas (Primary) with dynamic local JSON file backup (`db_mock.json`)
 - **Containerization:** Docker Compose (local environment stack orchestration)
 
+## 🌐 Live Links
+
+- **Backend:** https://uththan.onrender.com
+- **Frontend:** https://najiatislam.github.io/uththan
+
 ---
 
 ## Key Features
