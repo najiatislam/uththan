@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Overview
+## Overview
 
 **Uththan** is a web-based mobile-first application designed to address socioeconomic inequality by providing free academic training, legal quota search, micro-insurance protection plans, and volunteer career guidance.
 
@@ -15,7 +15,7 @@
 
 ---
 
-## 🛡️ Key Features
+## Key Features
 
 1. **শিক্ষা (Shikkha):** Free academic remedial courses (SSC/HSC level) with dynamic chapter checkpoints and progress meters.
 2. **অধিকার (Odhikar):** Searchable index of constitutional rights, job reservation quotas, and government welfare benefits.
@@ -25,7 +25,7 @@
 
 ---
 
-## ⚙️ Local Setup
+## Local Setup
 
 ### Prerequisite
 Ensure you have [Node.js (LTS)](https://nodejs.org) and [Git](https://git-scm.com) installed.
@@ -63,7 +63,7 @@ npm run dev
 
 ---
 
-## 🧪 Testing
+## Testing
 
 Execute test suites:
 
@@ -72,7 +72,7 @@ Execute test suites:
 
 ---
 
-## 🐳 Docker Deployment
+## Docker Deployment
 
 To launch the entire stack (Node, Vite, MongoDB) inside Docker:
 
@@ -84,4 +84,4 @@ docker compose up --build
 
 ---
 
-*Built with ❤️ for equality and progress — উত্থান · Ascent Towards Equality*
+*Built for equality and progress — উত্থান · Ascent Towards Equality*
