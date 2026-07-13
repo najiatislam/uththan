@@ -55,7 +55,7 @@ const swaggerSpec = swaggerJsdoc({
   },
   apis: ['./src/routes/*.ts', './dist/routes/*.js'],
 });
-app.use('/api/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
+app.use('/api/docs', swaggerUi.serveFiles(swaggerSpec), swaggerUi.setup(swaggerSpec));
 
 // Routes Configuration
 app.use('/api/auth', authRoutes);
